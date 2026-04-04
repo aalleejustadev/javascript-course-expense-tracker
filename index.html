@@ -36,6 +36,7 @@
           </div>
         </div>
       </div>
+
       <!-- Main Content -->
       <div class="main-content">
         <!-- Add Transaction Section -->
@@ -68,6 +69,22 @@
               </select>
             </div>
 
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category">
+                <option value="salary">💼 Salary</option>
+                <option value="freelance">💻 Freelance</option>
+                <option value="investment">📈 Investment</option>
+                <option value="food">🍔 Food</option>
+                <option value="transport">🚗 Transportation</option>
+                <option value="utilities">💡 Utilities</option>
+                <option value="entertainment">🎬 Entertainment</option>
+                <option value="shopping">🛍️ Shopping</option>
+                <option value="health">⚕️ Health</option>
+                <option value="other">📦 Other</option>
+              </select>
+            </div>
+
             <button type="submit" class="btn btn-primary">
               Add Transaction
             </button>
@@ -76,6 +93,38 @@
         <!-- Transaction History Section -->
         <div class="transactions-section">
           <h3 class="section-title">Recent Transactions</h3>
+          <div class="category-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="salary">💼 Salary</button>
+            <button class="filter-btn" data-category="food">🍔 Food</button>
+            <button class="filter-btn" data-category="transport">
+              🚗 Transport
+            </button>
+            <button class="filter-btn" data-category="utilities">
+              💡 Utilities
+            </button>
+            <button class="filter-btn" data-category="entertainment">
+              🎬 Entertainment
+            </button>
+            <button class="filter-btn" data-category="shopping">
+              🛍️ Shopping
+            </button>
+          </div>
+          <div class="date-filters">
+            <h4>Filter by Date:</h4>
+            <div class="filter-buttons">
+              <button class="date-filter-btn active" data-period="all">
+                All Time
+              </button>
+              <button class="date-filter-btn" data-period="today">Today</button>
+              <button class="date-filter-btn" data-period="week">
+                This Week
+              </button>
+              <button class="date-filter-btn" data-period="month">
+                This Month
+              </button>
+            </div>
+          </div>
           <ul id="list" class="transactions-list">
             <!-- Transactions will be added dynamically here -->
           </ul>
@@ -83,7 +132,7 @@
       </div>
     </div>
 
-    <!-- Scripts -->
+    <!-- Our Application -->
     <script src="js/app.js"></script>
   </body>
 </html>
